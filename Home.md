@@ -49,5 +49,11 @@ run : shell script to launch a test program to sort String[ ].
 -T 10 : Standard deviation is 10% to pass the **T**est.
 Default is 2%.  
 
+You may take a long time to complete a test
+because I executed the test on the CUI console
+launched by Ctrl+Alt+F1-F6 keys after GUI logout.
+Press Ctrl+Alt+F7 to return to GUI login screen.  
 
-QsortLib : 
+**QsortLib** sorts a String array as Object[ ] by java.util.Arrays.*sort*().
+**QuickHole** sorts by quicksort algorithm with
+[hole instead of swaps](https://github.com/leorge/qmisort/wiki/Hole-instead-of-swaps).
