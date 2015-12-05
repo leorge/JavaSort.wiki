@@ -16,7 +16,7 @@ Download this project.
 If you don't want to installed **git**,
 click **<> code** button on the top tab in this page,
 and click **Download ZIP** button at the right of the page.
-However, I recommend to install git,
+However, I recommend to install git
 because it is easy to update files by the following command.  
 
     $ git pull
