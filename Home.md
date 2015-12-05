@@ -33,11 +33,21 @@ and **te-common.jar** from
 [te-common-3.0.0-pre3.zip](http://sourceforge.net/projects/te-code/files/latest/download?source=files)
 to bin/ sub-directory.  
 
-Test
+The following list exhibits a sample of the test.
 
-    seq -w 1 10000 | shuf | ./run -T 5 h | C
-    QuickHole usec = 4984 spread = 5568 112 % [45546] (35064) 19822 3274 3203 3199 3286 3349 3148 2797 2779
-    QuickHole usec = 3193 spread = 252  8 % [2889] 2777 3022 3259 2846 3473 3239 (3483) 3368 3395 3360
-    QuickHole usec = 3412 spread = 144  4 % [3403] 3753 3347 3325 3301 3342 3388 (3954) 3359 3364 3531
+    $ ./random.awk 12 | xargs echo     # sample of output
+    10 03 08 07 05 11 03 04 11 06 08 00
+    $ ./random.awk 100000 | ./run -T 10 lhm    # test
+    QsortLib    usec = 43478 spread = 16658 38 % [184867] 87865 (90076) 39435 37565 37188 37766 37951 38148 38108 37280
+    QsortLib    usec = 37519 spread = 105   0 % [37555] 37389 37543 37521 (37852) 37409 37688 37558 37448 37657 37454
+    QuickHole   usec = 37734 spread = 111   0 % [164494] 37612 37763 37854 37616 37877 37844 37646 (38872) 37775 37623
+    QuickMedian usec = 32596 spread = 314   1 % [161201] 32228 32946 32423 (33899) 32619 32151 32602 32970 32973 32449
+> random.awk : awk script to generate a random data sequence.  
+xargs : linux command to build and execute command lines from standard input  
+echo : linux command to  display a line of text  
+run : shell script to launch a test program to sort String[ ].  
+-T 10 : Standard deviation is 10% to pass the **T**est.
+Default is 2%.  
 
-***
+
+QsortLib : 
