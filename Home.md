@@ -17,7 +17,7 @@ If you have not installed **git**,
 click **<> code** button on the top tab in this page,
 and click **Download ZIP** button.
 However, I recommend to install git,
-because it is easy to update files by following commands.  
+because it is easy to update files by the following command.  
 
     $ git pull
 
