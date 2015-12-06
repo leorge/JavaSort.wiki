@@ -83,3 +83,25 @@ where the elapsed time of quick_hole() at N=2^20=1M is 1.
 X axis is log2(N).
 
 ![performance](https://github.com/leorge/JavaSort/blob/master/performance.png)  
+> [data]()
+
+QsortLib is the slowest because the algorithm of
+[java.util.Arrays](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/7u40-b43/java/util/Arrays.java?av=f).sort(Object[ ] a)
+is
+[ComparableTimSort](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/7u40-b43/java/util/ComparableTimSort.java#ComparableTimSort.sort%28java.lang.Object%5B%5D%29).
+[TimSort](https://en.wikipedia.org/wiki/Timsort) is a hybrid sort of merge sort and insertion sort,
+invented by Tim Peters:
+the number of copies in merge sort is about 2 times of it in quicksort as below.
+The following list exhibits numbers of times in my another
+[C project](https://github.com/leorge/qmisort/wiki/Hybrid-sort).
+
+    $ N=10000; src/random.awk $N | Debug/Sort -N $N -mrqC 3 -D 3 -A M -l 8 -V 1
+    arguments : -N 10000 -mrqC 3 -D 3 -A M -l 8 -V 1
+    qsort(3)       usec = 8893 call = 0     compare = 120417 copy = 0
+    merge_sort()   usec = 4716 call = 9999  compare = 120417 copy = 130416
+    quick_random() usec = 4648 call = 6247  compare = 139147 copy = 73943
+    quick_hybrid() usec = 4602 call = 10000 compare = 120447 copy = 15032
+The number copy copies in merge_sort() is added number of comparisons and calls
+because every comparisons causes a copies and when a sub-array empties another sub-array is merged.
+On the contrary, the probability of copies after comparisons is 0.5 in quicksort.
+The number of copies in quick_hybrid() is the least because it uses **indirect** merge sort.
