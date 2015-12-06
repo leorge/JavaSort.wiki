@@ -63,8 +63,8 @@ sorts a String array as Object[ ] by java.util.Arrays.*sort*().
 is the simplest prototype of quicksort algorithm with
 [hole instead of swaps](https://github.com/leorge/qmisort/wiki/Hole-instead-of-swaps).
 [**QuickMedian**](https://github.com/leorge/JavaSort/blob/master/src/com/github/leorge/sort/QuickMedian.java)
-chooses a middle element when N is less than 9(=3\*3),
-median of 3 elements when N is less than 32(=2^5) else median of 5 using random numbers as a pivot.
+chooses a pivot at the middle of elements when N is less than 9(=3\*3),
+median of 3 elements when N is less than 32(=2^5) else median of 5 using random numbers.
 
 The 4th field is a mean of 10 elapsed time of left 12 data.
 The first data is omitted because every time large.
