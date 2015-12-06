@@ -66,6 +66,12 @@ is the simplest prototype of quicksort algorithm with
 chooses a pivot at the middle of elements when N is less than 9(=3\*3),
 median of 3 elements when N is less than 32(=2^5) else median of 5 using random numbers.
 
-The 4th field is a mean of 10 elapsed time of left 12 data.
-The first data is omitted because every time large.
+The 4th field is mean of 10 elapsed time of 12 data.
+The first data enclosed in square bracket is omitted because every time large.
 This is a systematic error.
+And the largest data enclosed in parentheses  in 11 data also is omitted because sometime it is large.
+This is a posiible error.
+
+The 7th filed is standard deviation (StDev) of 10 data.  
+The 8th field is percentage of StDev: 100 \* Stdev / Mean.
+The test repeats until the percentage becomes 2% or less.
