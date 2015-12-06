@@ -83,7 +83,7 @@ where the elapsed time of quick_hole() at N=2^20=1M is 1.
 X axis is log2(N).
 
 ![performance](https://github.com/leorge/JavaSort/blob/master/performance.png)  
-> [data]()
+> [data](https://github.com/leorge/JavaSort/blob/master/compare.sh)
 
 QsortLib is the slowest because the algorithm of
 [java.util.Arrays](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/7u40-b43/java/util/Arrays.java?av=f).sort(Object[ ] a)
