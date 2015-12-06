@@ -104,4 +104,4 @@ The following list exhibits numbers of times in my another
 The number copy copies in merge_sort() is added number of comparisons and calls
 because every comparisons causes a copies and when a sub-array empties another sub-array is merged.
 On the contrary, the probability of copies after comparisons is 0.5 in quicksort.
-The number of copies in quick_hybrid() is the least because it uses **indirect** merge sort.
+The number of copies in quick_hybrid() is the least because it calls **indirect** merge sort.
