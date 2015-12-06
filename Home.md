@@ -51,9 +51,8 @@ echo : linux command to  display a line of text
 -T 10 : Standard deviation is 10% to pass the **T**est.
 Default is 2%.  
 
-You may take a long time to complete a test
-if you execute the test on the GUI console.
-I executed the test on the CUI console
+If you take a long time to complete a test,
+please execute the test on the CUI console
 launched by Ctrl+Alt+F1-F6 keys after GUI logout.
 Press Ctrl+Alt+F7 to return to GUI login screen.  
 
@@ -76,3 +75,7 @@ This is a posiible error.
 The 7th filed is standard deviation (StDev) of 10 data.  
 The 8th field is percentage of StDev: 100 \* Stdev / Mean.
 The test repeats until the percentage becomes 2% or less.
+
+The following chart exhibits the relative performances of 3 algorithms above.
+
+![performance](http:
