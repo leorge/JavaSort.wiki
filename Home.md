@@ -102,4 +102,6 @@ The number copy copies in merge_sort() is added number of comparisons and calls
 because every comparisons bring about coping and when a sub-array empties another sub-array is merged.
 On the contrary, probability of copies after comparisons is 0.5 in quicksort.
 The number of copies in quick_hybrid() is the least because it calls **indirect** merge sort.
-The number of copies in indirect sort is nearly N.
+The number of copies in
+[indirect](https://github.com/leorge/qmisort/wiki/Indirect-sort)
+sort is nearly N.
