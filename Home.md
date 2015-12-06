@@ -103,5 +103,5 @@ because every comparisons bring about coping and when a sub-array empties anothe
 On the contrary, probability of copies after comparisons is 0.5 in quicksort.
 The number of copies in quick_hybrid() is the least because it calls **indirect** merge sort.
 The number of copies in
-[indirect](https://github.com/leorge/qmisort/wiki/Indirect-sort)
-sort is nearly N.
+[indirect sort](https://github.com/leorge/qmisort/wiki/Indirect-sort)
+is nearly N.
