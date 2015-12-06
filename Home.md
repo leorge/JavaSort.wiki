@@ -27,9 +27,9 @@ This project needs 2 jar files.
 to calculate statistics.
 1. [Command line parser](http://te-code.sourceforge.net/).
 
-Extract **commons-math3-3.5.jar** from
+Extract **commons-math3-3.5.jar** in the
 [commons-math3-3.5-bin.tar.gz](http://www.us.apache.org/dist//commons/math/binaries/commons-math3-3.5-bin.tar.gz)
-and **te-common.jar** from
+and **te-common.jar** in the
 [te-common-3.0.0-pre3.zip](http://sourceforge.net/projects/te-code/files/latest/download?source=files)
 to bin/ sub-directory.  
 
@@ -52,7 +52,8 @@ echo : linux command to  display a line of text
 Default is 2%.  
 
 You may take a long time to complete a test
-because I executed the test on the CUI console
+if you execute the test on the GUI console.
+I executed the test on the CUI console
 launched by Ctrl+Alt+F1-F6 keys after GUI logout.
 Press Ctrl+Alt+F7 to return to GUI login screen.  
 
