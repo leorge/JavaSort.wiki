@@ -52,7 +52,7 @@ echo : linux command to  display a line of text
 Default is 2%.  
 
 If you take a long time to complete a test,
-please execute the test on the CUI console
+retry the test on the CUI console
 launched by Ctrl+Alt+F1-F6 keys after GUI logout.
 Press Ctrl+Alt+F7 to return to GUI login screen.  
 
@@ -63,18 +63,23 @@ sorts a String array as Object[ ] by java.util.Arrays.*sort*().
 is the simplest prototype of quicksort algorithm with
 [hole instead of swaps](https://github.com/leorge/qmisort/wiki/Hole-instead-of-swaps).
 [**QuickMedian**](https://github.com/leorge/JavaSort/blob/master/src/com/github/leorge/sort/QuickMedian.java)
-chooses a pivot at the middle of elements when N is less than 9(=3\*3),
-median of 3 elements when N is less than 32(=2^5) else median of 5 using random numbers.
+chooses a pivot at the middle of elements when N \< 9(=3\*3),
+median of 3 elements when N \< 32(=2^5) else median of 5 using random numbers,
+where N is the number of elements.
 
 The 4th field is mean of 10 elapsed time of 12 data.
 The first data enclosed in square bracket is omitted because every time large.
 This is a systematic error.
 And the largest data enclosed in parentheses  in 11 data also is omitted because sometime it is large.
-This is a posiible error.
+This is a possible error that may caused by randomness or interrupt handlers.  
 
-The 7th filed is standard deviation (StDev) of 10 data.  
-The 8th field is percentage of StDev: 100 \* Stdev / Mean.
+The 7th filed is standard deviation (STDEV) of 10 data.  
+The 8th field is percentage of STDEV: 100 \* Stdev / Mean.
 The test repeats until the percentage becomes 2% or less.
 
-The following chart exhibits the relative performances of 3 algorithms above.  
+The following chart exhibits the relative performances of the algorithms.
+Y axis is normalized ***elapsed time* / *n*log(*n*)**,
+where the elapsed time of quick_hole() at N=2^20=1M is 1.
+X axis is log2(N).
+
 ![performance](https://github.com/leorge/JavaSort/blob/master/performance.png)  
