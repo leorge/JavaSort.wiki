@@ -69,7 +69,7 @@ where N is the number of elements.
 The 4th field is mean of 10 elapsed time of 12 data.
 The first data enclosed in square bracket is omitted because every time large.
 This is a systematic error.
-And the largest data enclosed in parentheses  in 11 data also is omitted because sometime it is large.
+And the largest data in 11 data, enclosed in parentheses, is also omitted because sometime it is large.
 This is a possible error that may caused by randomness or interrupt handlers.  
 The 7th filed is standard deviation (STDEV) of 10 data.  
 The 8th field is percentage of STDEV: 100 \* Stdev / Mean.
