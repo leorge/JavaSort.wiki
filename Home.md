@@ -85,7 +85,7 @@ X axis is log2(N).
 ![performance](https://github.com/leorge/JavaSort/blob/master/performance.png)  
 > [data](https://github.com/leorge/JavaSort/blob/master/compare.sh)
 
-QsortLib is the slowest because the algorithm of
+**QsortLib is the slowest** because the algorithm of
 [java.util.Arrays](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/7u40-b43/java/util/Arrays.java?av=f).sort(Object[ ] a)
 is
 [ComparableTimSort](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/7u40-b43/java/util/ComparableTimSort.java#ComparableTimSort.sort%28java.lang.Object%5B%5D%29).
