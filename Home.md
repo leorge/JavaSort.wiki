@@ -51,7 +51,7 @@ echo : linux command to  display a line of text
 -T 10 : Standard deviation is 10% to pass the **T**est.
 Default is 2%.  
 
-If you take a long time to complete a test,
+If you took a long time to complete a test,
 retry the test on the CUI console
 launched by Ctrl+Alt+F1-F6 keys after GUI logout.
 Press Ctrl+Alt+F7 to return to GUI login screen.  
