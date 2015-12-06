@@ -76,6 +76,5 @@ The 7th filed is standard deviation (StDev) of 10 data.
 The 8th field is percentage of StDev: 100 \* Stdev / Mean.
 The test repeats until the percentage becomes 2% or less.
 
-The following chart exhibits the relative performances of 3 algorithms above.
-
-![performance](http:
+The following chart exhibits the relative performances of 3 algorithms above.  
+![performance](https://github.com/leorge/JavaSort/blob/master/performance.png)  
