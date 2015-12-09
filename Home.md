@@ -14,7 +14,7 @@ Download this project.
     $ git clone https://github.com/leorge/JavaSort
     $ cd JavaSort
 If you don't want to install **git**,
-click **Download ZIP** button at the upper right in this page.
+click **Download ZIP** button at the upper right in the "\<> Code" page.
 However, I recommend you to install git
 because it is easy in this site to update files by the following command.  
 
