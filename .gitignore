@@ -1,3 +1,4 @@
 tmp*
+*.jar
 data
 .~lock.*
