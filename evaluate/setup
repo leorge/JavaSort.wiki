@@ -1,5 +1,5 @@
 #
-#	Download files to evaluate.
+#   Download files to evaluate.
 #
 INSTALLER=inst_cmd; NULL=/dev/null
 
@@ -8,16 +8,16 @@ INSTALLER=inst_cmd; NULL=/dev/null
 WEB="http://github.com/leorge"
 
 function guide () {
-	echo "Please setup $1."
-	echo "Visit the following URL and read the README.md below in the page."
-	echo "$WEB/$2" 
+    echo "Please setup $1."
+    echo "Visit the following URL and read the README.md below in the page."
+    echo "$WEB/$2" 
 }
 if ! which $INSTALLER > $NULL; then
-	guide scripts scripts
-	exit
+    guide scripts scripts
+    exit
 elif ! which random.awk > $NULL; then
-	guide "data generator" data
-	exit
+    guide "data generator" data
+    exit
 fi
 
 $INSTALLER bc
