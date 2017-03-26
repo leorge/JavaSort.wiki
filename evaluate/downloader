@@ -24,10 +24,11 @@ $INSTALLER bc
 
 # products
 
-wget -N $WEB/raw/master/JavaSort.{jar,ods}
+CODE=$WEB/raw/master
+wget -N $CODE/JavaSort.{jar,ods}
+wget -N $CODE/evaluate
 
 WIKI="$WEB/wiki/evaluate"
-wget -N $WIKI/evaluate
 wget -N $WIKI/te-common.jar
 wget -N $WIKI/commons-math3-3.6.1.jar
 
