@@ -24,12 +24,11 @@ $INSTALLER bc
 
 # products
 
+wget -N $WEB/raw/master/JavaSort.{jar,ods}
+
 WIKI="$WEB/JavaSort/wiki/evaluate"
-
 wget -N $WIKI/evaluate
-wget -N $WIKI/JavaSort.jar
-
-# The following files maybe not the latest.
-
 wget -N $WIKI/te-common.jar
 wget -N $WIKI/commons-math3-3.6.1.jar
+
+chmod +x evaluate
